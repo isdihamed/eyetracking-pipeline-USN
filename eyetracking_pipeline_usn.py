@@ -1,4 +1,8 @@
 """
+Copyright (c) 2026 Isdihar Hamed
+Geneva University Hospitals (HUG)
+Licensed under the MIT License (see LICENSE file).
+
 Pipeline Eye Tracking NSU - v13
 ===============================
 Same workflow as v11 (4 clicks to locate the tablet, ORB + RANSAC picture
@@ -55,8 +59,8 @@ Changes from v12
     (v12 assumed 10 ms).
 
 Usage:
-    python pipeline_eyetracking_v13.py              (all sessions not yet processed)
-    python pipeline_eyetracking_v13.py APA10_pre    (one session only)
+    python eyetracking_pipeline_usn.py              (all sessions not yet processed)
+    python eyetracking_pipeline_usn.py APA10_pre    (one session only)
 
 Outputs (new names, so that the earlier files are not overwritten):
 - CSV  : resultats_eyetracking_v5.csv
@@ -1163,7 +1167,7 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"  (lecture CSV existant impossible : {e})")
 
-    # Option : traiter une seule session, ex. python pipeline_eyetracking_v13.py APA10_pre
+    # Option : traiter une seule session, ex. python eyetracking_pipeline_usn.py APA10_pre
     import sys
     seule = sys.argv[1].strip().rstrip("/") if len(sys.argv) > 1 else None
     if seule:
