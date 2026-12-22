@@ -9,6 +9,7 @@ authors:
 version: "2.0.0"
 date-released: 2026-12-22
 license: MIT
+doi: 10.5281/zenodo.25524133
 repository-code: "https://github.com/isdihamed/eyetracking-pipeline-USN"
 keywords:
   - eye-tracking

@@ -1,5 +1,7 @@
 # Eye-Tracking Pipeline for Unilateral Spatial Neglect (USN)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25524133.svg)](https://doi.org/10.5281/zenodo.25524133)
+
 Pipeline for processing and analyzing eye-tracking recordings from patients with
 unilateral spatial neglect (USN) following stroke or brain tumor resection.
 
@@ -101,9 +103,10 @@ If you use this pipeline, please cite the version you used:
 
 > Hamed, I. (2026). Eye-Tracking Pipeline for Unilateral Spatial Neglect (USN)
 > Assessment (Version v2.0.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25524133
 
-The DOI of each version is listed on Zenodo. The previous version, v1.0.0, is
-archived at https://doi.org/10.5281/zenodo.21862296.
+The previous version, v1.0.0, is archived at
+https://doi.org/10.5281/zenodo.21862296.
 
 See also `CITATION.cff`.
 
